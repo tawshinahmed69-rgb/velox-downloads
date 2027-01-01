@@ -1,13 +1,13 @@
 # Velox user manual for Mac
 
-For Velox 0.4.1.
+For Velox 0.4.2.
 
 ## Install
 
 Needs a Mac with an Apple chip (M1 or newer) and macOS 13.3 or later.
 To check: Apple menu > About This Mac.
 
-1. Open `Velox_0.4.1_aarch64.dmg` and drag Velox into Applications.
+1. Open `Velox_0.4.2_aarch64.dmg` and drag Velox into Applications.
 2. Open Velox from Applications. The Mac says it cannot check the app. Choose
    "Done", not "Move to Bin".
 3. Open System Settings > Privacy & Security, scroll down to Velox and choose
@@ -45,7 +45,7 @@ Copy-protected videos and live broadcasts cannot be downloaded.
 
 Works in Chrome, Edge and Brave, not in Safari.
 
-1. Double-click `velox-extension-0.3.2.zip` to unzip it. Keep the
+1. Double-click `velox-extension-0.3.3.zip` to unzip it. Keep the
    folder: the browser goes on using it.
 2. Open `chrome://extensions` (`edge://extensions` in Edge, `brave://extensions`
    in Brave) and turn on "Developer mode".
@@ -54,7 +54,8 @@ Works in Chrome, Edge and Brave, not in Safari.
    "Copy pairing code".
 5. Click the Velox icon in the browser, paste the code and choose "Connect".
 
-After that, Velox takes over the browser's downloads while it is open. On a video,
+After that, Velox takes over the browser's downloads. If it is closed, it opens by
+itself. On a video,
 press "Download with Velox". You can also right-click a link or a video.
 Turn off other download managers' extensions: only one can take over a download.
 

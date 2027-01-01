@@ -6,9 +6,9 @@ A download manager for Windows and Mac, for files and videos. Made by Riaz Dewan
 
 | For | File | Manual |
 |---|---|---|
-| Windows 10 or 11 (64-bit) | [Velox for Windows](https://github.com/tawshinahmed69-rgb/velox-downloads/releases/download/v0.4.1/Velox_0.4.1_x64-setup.exe) | [Windows manual](MANUAL-WINDOWS.md) |
-| Mac with an Apple chip (M1 or newer), macOS 13.3 or later | [Velox for Mac](https://github.com/tawshinahmed69-rgb/velox-downloads/releases/download/v0.4.1/Velox_0.4.1_aarch64.dmg) | [Mac manual](MANUAL-MAC.md) |
-| Chrome, Edge and Brave | [Browser extension](https://github.com/tawshinahmed69-rgb/velox-downloads/releases/download/v0.4.1/velox-extension-0.3.2.zip) | In both manuals |
+| Windows 10 or 11 (64-bit) | [Velox for Windows](https://github.com/tawshinahmed69-rgb/velox-downloads/releases/download/v0.4.2/Velox_0.4.2_x64-setup.exe) | [Windows manual](MANUAL-WINDOWS.md) |
+| Mac with an Apple chip (M1 or newer), macOS 13.3 or later | [Velox for Mac](https://github.com/tawshinahmed69-rgb/velox-downloads/releases/download/v0.4.2/Velox_0.4.2_aarch64.dmg) | [Mac manual](MANUAL-MAC.md) |
+| Chrome, Edge and Brave | [Browser extension](https://github.com/tawshinahmed69-rgb/velox-downloads/releases/download/v0.4.2/velox-extension-0.3.3.zip) | In both manuals |
 
 Windows and macOS show a warning the first time, because Velox has no paid certificate.
 The manuals explain what to do.

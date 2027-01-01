@@ -1,12 +1,12 @@
 # Velox user manual for Windows
 
-For Velox 0.4.1.
+For Velox 0.4.2.
 
 ## Install
 
 Needs 64-bit Windows 10 or 11. No administrator rights are needed.
 
-1. Open `Velox_0.4.1_x64-setup.exe`.
+1. Open `Velox_0.4.2_x64-setup.exe`.
 2. If Windows says "Windows protected your PC", choose "More info", then
    "Run anyway".
 3. Follow the installer, then open Velox from the Start menu.
@@ -42,7 +42,7 @@ Copy-protected videos and live broadcasts cannot be downloaded.
 
 Works in Chrome, Edge and Brave.
 
-1. Right-click `velox-extension-0.3.2.zip` and choose "Extract All". Keep the
+1. Right-click `velox-extension-0.3.3.zip` and choose "Extract All". Keep the
    folder: the browser goes on using it.
 2. Open `chrome://extensions` (`edge://extensions` in Edge, `brave://extensions`
    in Brave) and turn on "Developer mode".
@@ -51,7 +51,8 @@ Works in Chrome, Edge and Brave.
    "Copy pairing code".
 5. Click the Velox icon in the browser, paste the code and choose "Connect".
 
-After that, Velox takes over the browser's downloads while it is open. On a video,
+After that, Velox takes over the browser's downloads. If it is closed, it opens by
+itself. On a video,
 press "Download with Velox". You can also right-click a link or a video.
 Turn off other download managers' extensions: only one can take over a download.
 
