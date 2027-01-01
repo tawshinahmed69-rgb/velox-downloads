@@ -1,12 +1,12 @@
 # Velox user manual for Windows
 
-For Velox 0.4.0.
+For Velox 0.4.1.
 
 ## Install
 
 Needs 64-bit Windows 10 or 11. No administrator rights are needed.
 
-1. Open `Velox_0.4.0_x64-setup.exe`.
+1. Open `Velox_0.4.1_x64-setup.exe`.
 2. If Windows says "Windows protected your PC", choose "More info", then
    "Run anyway".
 3. Follow the installer, then open Velox from the Start menu.
@@ -70,6 +70,8 @@ Choose "Save" when you are done.
 
 - A video site stopped working: Settings > Video sites > "Update video support".
 - A download failed: read the reason under its name, then choose "Retry".
+- A link expired: get a new link from the site, choose "New link" on the failed
+  download and paste it. Velox continues where it stopped if the site allows it.
 - No button on a video: click the Velox icon in the browser and choose
   "Download the video on this page".
 - The extension does not connect: make sure Velox is open, then copy the pairing

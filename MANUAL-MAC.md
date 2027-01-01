@@ -1,13 +1,13 @@
 # Velox user manual for Mac
 
-For Velox 0.4.0.
+For Velox 0.4.1.
 
 ## Install
 
 Needs a Mac with an Apple chip (M1 or newer) and macOS 13.3 or later.
 To check: Apple menu > About This Mac.
 
-1. Open `Velox_0.4.0_aarch64.dmg` and drag Velox into Applications.
+1. Open `Velox_0.4.1_aarch64.dmg` and drag Velox into Applications.
 2. Open Velox from Applications. The Mac says it cannot check the app. Choose
    "Done", not "Move to Bin".
 3. Open System Settings > Privacy & Security, scroll down to Velox and choose
@@ -73,6 +73,8 @@ Choose "Save" when you are done.
 
 - A video site stopped working: Settings > Video sites > "Update video support".
 - A download failed: read the reason under its name, then choose "Retry".
+- A link expired: get a new link from the site, choose "New link" on the failed
+  download and paste it. Velox continues where it stopped if the site allows it.
 - No button on a video: click the Velox icon in the browser and choose
   "Download the video on this page".
 - The extension does not connect: make sure Velox is open, then copy the pairing
